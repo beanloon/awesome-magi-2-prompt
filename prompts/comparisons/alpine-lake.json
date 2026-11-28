@@ -1,0 +1,23 @@
+{
+  "id": "alpine-lake",
+  "title": "Alpine Lake",
+  "title_zh": "高山湖",
+  "section": "comparisons",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "1080p, 25 fps upscaled output before and after reinforcement learning.",
+  "videos": {
+    "before": "videos/comparisons/alpine-lake-before.mp4",
+    "after": "videos/comparisons/alpine-lake-after.mp4"
+  },
+  "posters": {
+    "before": "posters/alpine-lake-before.webp",
+    "after": "posters/alpine-lake-after.webp"
+  },
+  "duration_seconds": 30.16,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_videos": {
+    "before": "https://static.magi.world/media/website/522acf6244e9bab155841eaa81d54072ba216440ef2b31a56958bbf6fa5d1a3d.mp4",
+    "after": "https://static.magi.world/media/website/3dafefd20ec804cea9737517b692eadf229dc147437351f58337acc013876b39.mp4"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "preview-to-magi-2",
+  "title": "From “Preview” to “MAGI-2”",
+  "title_zh": "从 Preview 到 MAGI-2",
+  "section": "showcase",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "Editing a screen recording of the MAGI-2 Preview homepage via text instructions: the cursor becomes an eraser to remove “Preview,” and the background planet spirals into a black hole that swallows the surrounding UI, leaving “Introducing MAGI-2” on a clean black frame.",
+  "video": "videos/showcase/preview-to-magi-2.mp4",
+  "poster": "posters/preview-to-magi-2.webp",
+  "width": 1920,
+  "height": 1080,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_video": "https://static.magi.world/media/website/4a6c7a224b68c5637bd2c1e6cd75d723a205f57cd75a52fbcbe684544dd14c38.mp4"
+}

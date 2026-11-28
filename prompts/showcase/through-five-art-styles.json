@@ -1,0 +1,15 @@
+{
+  "id": "through-five-art-styles",
+  "title": "Through Five Art Styles",
+  "title_zh": "穿越五种画风",
+  "section": "showcase",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "Conditioned on five classic paintings (including The Starry Night, Water Lilies, and A Sunday Afternoon on the Island of La Grande Jatte), generated in a single 30-second continuous take with coherent motion and smooth stylistic transitions.",
+  "video": "videos/showcase/through-five-art-styles.mp4",
+  "poster": "posters/through-five-art-styles.webp",
+  "width": 1920,
+  "height": 1080,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_video": "https://static.magi.world/media/website/01f847c8f459fa2b2831796dade7fa9b72acdfe5f77538044d455973f07c6362.mp4"
+}

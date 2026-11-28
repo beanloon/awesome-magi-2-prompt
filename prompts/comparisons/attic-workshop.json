@@ -1,0 +1,23 @@
+{
+  "id": "attic-workshop",
+  "title": "Attic Workshop",
+  "title_zh": "阁楼工坊",
+  "section": "comparisons",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "1080p, 25 fps upscaled output before and after reinforcement learning.",
+  "videos": {
+    "before": "videos/comparisons/attic-workshop-before.mp4",
+    "after": "videos/comparisons/attic-workshop-after.mp4"
+  },
+  "posters": {
+    "before": "posters/attic-workshop-before.webp",
+    "after": "posters/attic-workshop-after.webp"
+  },
+  "duration_seconds": 27.92,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_videos": {
+    "before": "https://static.magi.world/media/website/d4ea85809fce7534177fa1d3c6a6e3a8f1f5e95ffb0455de5b82e76f8df334d4.mp4",
+    "after": "https://static.magi.world/media/website/229a38e0758e68f798c600816654ce75d0c9f72427431481d94c367f02a17f6c.mp4"
+  }
+}

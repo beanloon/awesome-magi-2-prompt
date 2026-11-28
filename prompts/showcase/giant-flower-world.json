@@ -1,0 +1,19 @@
+{
+  "id": "giant-flower-world",
+  "title": "Into the Giant Flower World",
+  "title_zh": "进入巨大的花世界",
+  "section": "showcase",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "Locks character appearance, wardrobe, and three distinct floral environments (an iris hillside, a pink rose garden, and a lily valley) via reference images, alternating close-ups, low-angle POVs, and wide shots with natural leaf and petal occlusion transitions.",
+  "video": "videos/showcase/giant-flower-world.mp4",
+  "poster": "posters/giant-flower-world.webp",
+  "reference_images": [
+    "references/giant-flower-world.webp"
+  ],
+  "reference_caption": "Character and multi-scene reference images used for Into the Giant Flower World — iris hillside, pink rose garden, lily valley, and locked character wardrobe.",
+  "width": 1920,
+  "height": 1080,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_video": "https://static.magi.world/media/website/7e823798bc17774a51d5f9ef8ad1cf6b1db750058c7c80a24bde83a46d83debc.mp4"
+}

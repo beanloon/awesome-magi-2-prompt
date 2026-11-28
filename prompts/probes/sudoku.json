@@ -1,0 +1,16 @@
+{
+  "id": "sudoku",
+  "title": "9×9 Sudoku probe",
+  "title_zh": "九宫数独",
+  "section": "probes",
+  "prompt": "Solve this 9×9 Sudoku puzzle step by step, filling each empty cell one by one while keeping all given digits unchanged.",
+  "prompt_status": "verbatim",
+  "official_description": "9×9 Sudoku probe (480B pre-trained checkpoint, PE off).",
+  "video": "videos/probes/sudoku.mp4",
+  "poster": "posters/sudoku.webp",
+  "width": 480,
+  "height": 480,
+  "prompt_enhancement": "off",
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_video": "https://static.magi.world/media/website/3522a0a956303744982926dce8df03555765e7ff8c7693ba887a3e5d6e60a40a.mp4"
+}

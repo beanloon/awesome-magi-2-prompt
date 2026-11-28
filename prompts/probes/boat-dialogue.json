@@ -1,0 +1,16 @@
+{
+  "id": "boat-dialogue",
+  "title": "Boat dialogue",
+  "title_zh": "船上对白",
+  "section": "probes",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "Boat dialogue between Lu Su and Zhuge Liang (480B pre-trained checkpoint, PE off; no framing, camera angles, or cut points specified). The post says the input was character and scene references plus three story beats.",
+  "video": "videos/probes/boat-dialogue.mp4",
+  "poster": "posters/boat-dialogue.webp",
+  "width": 1260,
+  "height": 720,
+  "prompt_enhancement": "off",
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_video": "https://static.magi.world/media/website/7e0348ab6faac8f74dc85025a0970d6bd73158c132c95d1e5a11cfe42a0cffd9.mp4"
+}

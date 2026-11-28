@@ -1,0 +1,23 @@
+{
+  "id": "lunar-cave",
+  "title": "Lunar Cave",
+  "title_zh": "月洞",
+  "section": "comparisons",
+  "prompt": null,
+  "prompt_status": "not_published",
+  "official_description": "1080p, 25 fps upscaled output before and after reinforcement learning.",
+  "videos": {
+    "before": "videos/comparisons/lunar-cave-before.mp4",
+    "after": "videos/comparisons/lunar-cave-after.mp4"
+  },
+  "posters": {
+    "before": "posters/lunar-cave-before.webp",
+    "after": "posters/lunar-cave-after.webp"
+  },
+  "duration_seconds": 25.04,
+  "source": "https://sand.ai/blog/magi-2/",
+  "source_videos": {
+    "before": "https://static.magi.world/media/website/5df9e148876f8d86a050f136d3f349ca81b0eb472fee11b56a666670fd3194de.mp4",
+    "after": "https://static.magi.world/media/website/3f86e0ff4b9f61e714614d560576368f7e695354aa9f81c1693b13107d0d2869.mp4"
+  }
+}
