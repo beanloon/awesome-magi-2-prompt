@@ -5,6 +5,86 @@
 在 **[magi-2.co](https://magi-2.co)** 用这些写法生成视频。  
 Turn these prompts into video at **[magi-2.co](https://magi-2.co)**.
 
+## 成片 / Clips
+
+下面可以直接播放。`videos/` 里是从官方页面下载的原片。较长的几条在这个页面用较小的预览，避免 README 加载整段 1080p 原片。
+
+### 穿越五种画风 / Through Five Art Styles
+
+https://github.com/user-attachments/assets/1b603e1a-cdc1-4d8d-89ee-ba07485fe942
+
+原片：[`videos/showcase/through-five-art-styles.mp4`](videos/showcase/through-five-art-styles.mp4)
+
+### 进入巨大的花世界 / Into the Giant Flower World
+
+https://github.com/user-attachments/assets/81734441-a642-4259-a9f4-5c760ed3c537
+
+![Character and scene references](references/giant-flower-world.webp)
+
+原片：[`videos/showcase/giant-flower-world.mp4`](videos/showcase/giant-flower-world.mp4) · 参考图：[`references/giant-flower-world.webp`](references/giant-flower-world.webp)
+
+### 精确时间线与切镜 / Precision Timeline & Shot-Cut Control
+
+https://github.com/user-attachments/assets/f37e3a4d-ebaa-4d39-b3fb-0253223ecbeb
+
+这段就是冬日城市追逐。提示词原文在 [`prompts/official/winter-city-chase.json`](prompts/official/winter-city-chase.json)。
+
+原片：[`videos/showcase/timeline-shot-cuts.mp4`](videos/showcase/timeline-shot-cuts.mp4)
+
+### 从 Preview 到 MAGI-2 / From “Preview” to “MAGI-2”
+
+https://github.com/user-attachments/assets/ce719376-5bbc-4e87-9aff-e7d87c5ee9a9
+
+原片：[`videos/showcase/preview-to-magi-2.mp4`](videos/showcase/preview-to-magi-2.mp4)
+
+### 九宫数独 / 9×9 Sudoku
+
+https://github.com/user-attachments/assets/c920b0df-d469-41fc-bad5-93808263314b
+
+原片：[`videos/probes/sudoku.mp4`](videos/probes/sudoku.mp4)
+
+### 船上对白 / Boat dialogue
+
+https://github.com/user-attachments/assets/22f43ac2-0d2c-4d5e-aec0-b8e4a5dcfa36
+
+原片：[`videos/probes/boat-dialogue.mp4`](videos/probes/boat-dialogue.mp4)
+
+### 月洞 / Lunar Cave
+
+强化学习前 / Before RL
+
+https://github.com/user-attachments/assets/8e44a289-c833-499c-a6d7-6cb96ebc6890
+
+强化学习后 / After RL
+
+https://github.com/user-attachments/assets/96ac433f-1327-4f32-b80a-8a3a9bd5b672
+
+原片：[`videos/comparisons/lunar-cave-before.mp4`](videos/comparisons/lunar-cave-before.mp4) · [`videos/comparisons/lunar-cave-after.mp4`](videos/comparisons/lunar-cave-after.mp4)
+
+### 阁楼工坊 / Attic Workshop
+
+强化学习前 / Before RL
+
+https://github.com/user-attachments/assets/680be19d-66f6-41cd-858f-b6c934d700e6
+
+强化学习后 / After RL
+
+https://github.com/user-attachments/assets/48719c48-135d-4109-af98-d5c97dbc0801
+
+原片：[`videos/comparisons/attic-workshop-before.mp4`](videos/comparisons/attic-workshop-before.mp4) · [`videos/comparisons/attic-workshop-after.mp4`](videos/comparisons/attic-workshop-after.mp4)
+
+### 高山湖 / Alpine Lake
+
+强化学习前 / Before RL
+
+https://github.com/user-attachments/assets/b499dc73-734b-4ac9-a6bf-99d80cacc22b
+
+强化学习后 / After RL
+
+https://github.com/user-attachments/assets/e781e80d-91aa-4244-a2ee-3802551ae00a
+
+原片：[`videos/comparisons/alpine-lake-before.mp4`](videos/comparisons/alpine-lake-before.mp4) · [`videos/comparisons/alpine-lake-after.mp4`](videos/comparisons/alpine-lake-after.mp4)
+
 ## 中文
 
 这些条目整理自 Sand.ai 的 [MAGI-2 技术文章](https://sand.ai/blog/magi-2/)（2026-11-24）和 MAGI 官方账号 [@magiai_hq](https://x.com/magiai_hq)（2026-11-26）。每一条都尽量把提示词和它对应的成片放在一起。
@@ -37,7 +117,7 @@ Turn these prompts into video at **[magi-2.co](https://magi-2.co)**.
 
 `prompt_status` 为 `not_published` 时，`official_description` 是文章里的说明，不是模型输入。
 
-点开 `videos/` 里的 mp4 即可播放。对比条目各有一段强化学习前、一段强化学习后。
+成片在上面的 [成片](#成片--clips) 里直接播放。对比条目各有一段强化学习前、一段强化学习后。
 
 ### 目录
 
@@ -80,7 +160,7 @@ An entry with a published prompt looks like this:
 
 When `prompt_status` is `not_published`, `official_description` is the post’s description, not the model input.
 
-Open an mp4 under `videos/` to play it. Each comparison has one clip from before reinforcement learning and one from after.
+The clips play in [Clips](#成片--clips) above. Each comparison has one clip from before reinforcement learning and one from after.
 
 ### Layout
 
